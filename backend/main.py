@@ -1,3 +1,4 @@
+from services.score_engine import calculate_score
 from services.match_engine import compare_skills
 from services.jd_extractor import extract_jd_details
 from fastapi import Form
@@ -89,6 +90,12 @@ async def compare_resume_jd(
             resume["skills"],
             jd["mandatory_skills"]
         )
+        score = calculate_score(
+            experience,
+            skill_match,
+            career_gap,
+            jd
+        )
         print("✅ Skill match completed")
 
         return {
@@ -96,7 +103,8 @@ async def compare_resume_jd(
             "jd": jd,
             "experience": experience,
             "career_gap": career_gap,
-            "skill_match": skill_match
+            "skill_match": skill_match,
+            "score": score
         }
 
     except Exception as e:
