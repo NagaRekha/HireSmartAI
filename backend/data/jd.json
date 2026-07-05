@@ -1,0 +1,37 @@
+{
+    "job_title": "Standard Cell Library Characterization Engineer",
+    "experience_required": "3-7 years of experience in Standard Cell Library Characterization",
+    "mandatory_skills": [
+        "Standard Cell Library Characterization",
+        "Timing and power modeling",
+        "Library validation",
+        "Liberate",
+        "PrimeLib",
+        "SiliconSmart",
+        "Standard cell library design and characterization methodologies",
+        "Liberty (.lib)",
+        "Library Compiler (.db)",
+        "Library QA/validation",
+        "Combinational and sequential cell characterization",
+        "SPICE simulators (HSPICE, Spectre, FineSim)",
+        "Static Timing Analysis (STA)",
+        "Synthesis concepts",
+        "Design Compiler",
+        "Liberty syntax",
+        "Scripting (Tcl, Perl, Shell, Python)",
+        "Debugging",
+        "Analytical skills",
+        "Problem-solving skills",
+        "Advanced semiconductor technology nodes (7nm/5nm/3nm)"
+    ],
+    "good_to_have": [
+        "Apache RedHawk view generation",
+        "Voltus view generation",
+        "Automation framework development for characterization and QA",
+        "Experience mentoring junior engineers",
+        "Custom cell characterization",
+        "Advanced characterization flows"
+    ],
+    "education": "",
+    "location": ""
+}

@@ -1,0 +1,78 @@
+{
+    "candidate_name": "Harekrishna Kumar",
+    "email": "harekrishnabgp@gmail.com",
+    "phone": "+918755754987",
+    "location": "Bhagalpur, Bihar (India)",
+    "companies": [
+        {
+            "company": "CoreIC Technologies Pvt. Limited",
+            "designation": "Circuit Design Engineer",
+            "start_date": "2026-01",
+            "end_date": "Present"
+        },
+        {
+            "company": "Exiger Technologies & Accenture Solutions Pvt Limited",
+            "designation": "Standard Cell Design and Characterization Engineer",
+            "start_date": "2025-01",
+            "end_date": "2026-01"
+        },
+        {
+            "company": "HCL Technology Limited",
+            "designation": "VLSI Design and Characterization Engineer",
+            "start_date": "2021-09",
+            "end_date": "2025-01"
+        }
+    ],
+    "education": [
+        {
+            "degree": "Ph.D in Electronics and Communication Engineering",
+            "college": "GLA University, Mathura, U.P",
+            "year": "2021"
+        },
+        {
+            "degree": "M.Tech in Electronics and Communication Engineering",
+            "college": "GLA University, Mathura",
+            "year": "2018"
+        },
+        {
+            "degree": "B.Tech in Electronics and Communication Engineering",
+            "college": "AKTU, Lucknow",
+            "year": "2015"
+        }
+    ],
+    "skills": [
+        "CMOS Logic Design",
+        "Standard Cell Circuit Design",
+        "Transistor Sizing",
+        "Low Power Design",
+        "PPA optimization",
+        "Pre layout Simulation",
+        "Post layout Simulation",
+        "PVT corner analysis",
+        "Monte-Carlo Simulation",
+        "NLDM Modeling",
+        "CCS Modeling",
+        "LVF Modeling",
+        "PVT Corner Analysis",
+        "Variation Analysis (OCV/AOCV)",
+        "Timing Characterization",
+        "Power Characterization",
+        "Liberty (.lib) Generation",
+        "Static Timing Analysis (STA)",
+        "Setup Time Analysis",
+        "Hold Time Analysis",
+        "Cadence Virtuoso",
+        "Spectre",
+        "Liberate",
+        "Liberate_AMS",
+        "Tempus",
+        "Calibre (xAct)",
+        "SiliconSmart",
+        "Hspice",
+        "Finesim",
+        "45nm",
+        "16nm",
+        "7nm Finfet",
+        "CMOS"
+    ]
+}

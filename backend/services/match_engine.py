@@ -13,7 +13,7 @@ def normalize_skills(skills):
 
         for master_skill, aliases in SKILL_DICTIONARY.items():
 
-            if skill_lower == master_skill:
+            if skill_lower == master_skill.lower():
                 normalized.add(master_skill)
                 matched = True
                 break
@@ -35,17 +35,58 @@ def normalize_skills(skills):
 
 def compare_skills(resume_skills, jd_skills):
 
-    resume_normalized = normalize_skills(resume_skills)
+    IGNORE_SKILLS = {
+        "windows",
+        "linux",
+        "ms office",
+        "communication",
+        "leadership",
+        "team player",
+        "hardworking",
+        "problem solving"
+    }
+
+    strong_skills = []
+
+    for skill in resume_skills:
+        if skill.lower() not in IGNORE_SKILLS:
+            strong_skills.append(skill)
+
+    resume_normalized = normalize_skills(strong_skills)
     jd_normalized = normalize_skills(jd_skills)
 
     matched = sorted(list(resume_normalized & jd_normalized))
     missing = sorted(list(jd_normalized - resume_normalized))
-    extra = sorted(list(resume_normalized - jd_normalized))
+    IGNORE_MISSING = {
+        "communication",
+        "analytical skills",
+        "problem-solving skills",
+        "leadership",
+        "team player"
+    }
+
+    missing = [
+    skill for skill in missing
+    if skill.lower() not in IGNORE_MISSING
+    ]
+
+    if len(jd_normalized) == 0:
+        percentage = 0
+    else:
+        percentage = round((len(matched) / len(jd_normalized)) * 100)
 
     return {
-        "matched_skills": matched,
-        "missing_skills": missing,
-        "extra_skills": extra,
+
+        "candidate_strong_skills": sorted(strong_skills)[:15],
+
+        "jd_skills_found": matched,
+
+        "critical_skills_missing": missing,
+
+        "match_percentage": percentage,
+
         "match_count": len(matched),
+
         "required_count": len(jd_normalized)
+
     }
